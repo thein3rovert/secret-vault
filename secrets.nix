@@ -13,6 +13,7 @@ let
     "thein3rovert_runner"
     "thein3rovert_roan"
     "thein3rovert_zeke"
+    "thein3rovert_monty"
   ];
 
   systemKeys = builtins.map (host: builtins.readFile ./publicKeys/root_${host}.pub) hosts;
